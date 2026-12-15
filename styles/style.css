@@ -50,10 +50,6 @@ ul, ol {
   align-items: flex-end;
 }
 
-.result {
-
-}
-
 .content__details {
   flex-grow: 1;
   display: flex;
